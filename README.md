@@ -90,3 +90,34 @@ a bar chart saved as:
 - The JSON response contains a list of students.
 - Every student has a `name` and `score` field.
 - Scores are numeric values between 0 and 100.
+
+
+## Assignment 1 - Q3: CSV Import to SQLite
+
+### Description
+This Python program reads user names and emails
+from a CSV file and stores them in an SQLite database.
+
+### Duplicate Email Handling
+The email column uses a UNIQUE constraint.
+INSERT OR IGNORE prevents duplicate email records
+from being inserted into the database.
+
+### Empty Row Handling
+Rows with missing names or emails are skipped
+to prevent incomplete records.
+
+### Email Validation
+A basic validation checks whether the email
+contains the @ symbol.
+
+### How to Run
+
+```bash
+python assignment-1/q3_csv_import.py
+```
+
+### Technologies Used
+- Python
+- CSV Module
+- SQLite
