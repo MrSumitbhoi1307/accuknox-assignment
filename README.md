@@ -49,3 +49,44 @@ I have mainly worked with JavaScript (MERN stack). I learned Python for this ass
 - Every student has a `name` and `score` field.
 - Scores are numeric values between 0 and 100.
 - The chart is saved as `assignment-1/scores_chart.png`.
+
+
+## Assignment 1, Q2: Scores Average and Bar Chart
+
+### Description
+
+Fetch student scores from a public JSON URL hosted on GitHub,
+calculate the average score, and display student scores
+using a Matplotlib bar chart.
+
+### Data Source
+
+Since there was no public API available for student scores,
+I created my own JSON file and hosted it on GitHub.
+
+### How to Run
+
+Install required libraries:
+
+```bash
+pip install requests matplotlib
+```
+
+Run the program:
+
+```bash
+python assignment-1/q2_scores_chart.py
+```
+
+### Output
+
+The program calculates the average score and generates
+a bar chart saved as:
+
+`assignment-1/scores_chart.png`
+
+### Assumptions
+
+- The JSON response contains a list of students.
+- Every student has a `name` and `score` field.
+- Scores are numeric values between 0 and 100.
