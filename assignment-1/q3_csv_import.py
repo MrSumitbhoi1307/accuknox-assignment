@@ -16,32 +16,34 @@ CSV_FILE = os.path.join(BASE_DIR, "users.csv")
 DB_NAME = os.path.join(BASE_DIR, "users.db")
 
 
-# ---------------------------------
-# 1. Read Users from CSV
-# ---------------------------------
-
 def read_users():
 
     try:
-        with open(CSV_FILE, newline="", encoding="utf-8") as f:
+        with open(CSV_FILE, newline="", encoding="utf-8-sig") as f:
 
-            reader = csv.DictReader(f)
+            reader = csv.DictReader(f, skipinitialspace=True)
+
+            # Normalize CSV column names
+            if reader.fieldnames:
+                reader.fieldnames = [
+                    header.strip().lstrip("\ufeff").lower()
+                    for header in reader.fieldnames
+                ]
+
+            print("CSV Columns:", reader.fieldnames)
 
             users = []
 
             for row in reader:
                 users.append(row)
 
+            print("First Row:", users[0] if users else "No data")
+
             return users
 
     except FileNotFoundError:
         print("CSV file not found:", CSV_FILE)
         return None
-
-
-# ---------------------------------
-# 2. Save Users into SQLite
-# ---------------------------------
 
 def save_users(users):
 
@@ -95,10 +97,6 @@ def save_users(users):
             conn.close()
 
 
-# ---------------------------------
-# 3. Display Users
-# ---------------------------------
-
 def show_users():
 
     conn = sqlite3.connect(DB_NAME)
@@ -122,10 +120,6 @@ def show_users():
         conn.close()
 
 
-# ---------------------------------
-# 4. Main Function
-# ---------------------------------
-
 def main():
 
     users = read_users()
@@ -147,11 +141,6 @@ def main():
     except sqlite3.Error as e:
         print("Database error:", e)
         sys.exit(1)
-
-
-# ---------------------------------
-# Program Execution
-# ---------------------------------
 
 if __name__ == "__main__":
     main()
