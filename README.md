@@ -42,3 +42,10 @@ python assignment-1/q1_books_api.py
 ## Note on my background
 
 I have mainly worked with JavaScript (MERN stack). I learned Python for this assignment.
+
+## Assumptions
+
+- The JSON response contains a list of students.
+- Every student has a `name` and `score` field.
+- Scores are numeric values between 0 and 100.
+- The chart is saved as `assignment-1/scores_chart.png`.
