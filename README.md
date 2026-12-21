@@ -1,6 +1,6 @@
 # AccuKnox Assignment: AI Security Engineer Trainee
 
-This repository contains my Python assignment solutions, including API data fetching, SQLite database operations, CSV importing, and data visualization.
+This repository contains my Python assignment solutions, including API integration, SQLite database operations, CSV data importing, and data visualization.
 
 ## Progress
 
@@ -22,42 +22,42 @@ This repository contains my Python assignment solutions, including API data fetc
 pip install requests matplotlib
 ```
 
-**Note:** Q3 uses only Python standard library modules (`csv`, `sqlite3`, `os`, and `sys`). No additional packages are required for Q3.
+**Note:** Q3 uses only Python standard library modules. No additional packages are required for Q3.
 
 ---
 
 ## Assignment 1, Q1: Books API to SQLite
 
-**What it does:**
+### What it does
 
 This program fetches programming books from the Open Library API and stores their details in an SQLite database. It saves the book title, author, and first publication year, then displays the stored records.
 
-**How to run:**
+### How to Run
 
 ```bash
 python assignment-1/q1_books_api.py
 ```
 
-**How it works:**
+### How it works
 
 - `fetch_books()`: Sends a GET request to the Open Library API and retrieves book information in JSON format.
 - `save_books()`: Creates an SQLite table and inserts book details into the database.
-- `show_books()`: Reads the saved book records and displays them in the terminal.
+- `show_books()`: Retrieves stored book records and displays them in the terminal.
 
-**Error handling:**
+### Error Handling
 
 - API request failures are handled using `requests.RequestException`.
 - Invalid JSON responses are handled using `ValueError`.
 - Database errors are handled using `sqlite3.Error`.
 - The program stops with an error message if the API or database operation fails.
 
-**Assumptions:**
+### Assumptions
 
 1. I selected the `subjects/programming` endpoint because the assignment focuses on retrieving programming-related books.
 2. Only the first author is stored when a book has multiple authors.
 3. If the publication year is missing, `NULL` is stored in the database.
 4. Duplicate books are avoided using a `UNIQUE` constraint on the book key and `INSERT OR IGNORE`.
-5. The book information is stored using the values returned by the API without manually changing the source data.
+5. The book information is stored as returned by the API without manually modifying the source data. For example, *The Art of Computer Programming* is returned with the publication year 1922, and I have kept that value unchanged.
 
 ---
 
@@ -94,7 +94,7 @@ The program displays:
 - Bar chart showing individual student scores.
 - A horizontal dashed line representing the average score.
 
-The chart is saved as:
+The chart is saved at:
 
 `assignment-1/scores_chart.png`
 
@@ -124,7 +124,7 @@ Sumit,sumit@example.com
 Rahul,rahul@example.com
 ```
 
-The program uses these headers to identify the name and email fields. This header format is important because missing or incorrect headers can cause the program to read empty values.
+The program uses these headers to identify the name and email fields. This header format is important because incorrect or missing headers can cause the program to read empty values.
 
 ### Duplicate Email Handling
 
@@ -178,3 +178,7 @@ Existing records remain in the database, and only new valid email addresses are 
 6. The SQLite database is stored in the same directory as the Python script.
 
 ---
+
+## Note on My Background
+
+I have mainly worked with JavaScript and the MERN stack. I learned and applied Python concepts while completing this assignment, including API integration, file handling, SQLite database operations, and data visualization.
