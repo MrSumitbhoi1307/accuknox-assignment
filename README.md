@@ -1,6 +1,8 @@
 # AccuKnox Assignment – AI Security Engineer Trainee
 
-This repository contains my solutions for the AccuKnox AI Security Engineer Trainee assignment. The work includes Python programming, API integration, SQLite database operations, CSV data processing, data visualization, and database workflow implementation.
+This repository contains my solutions for the AccuKnox AI Security Engineer Trainee assignment.
+
+The assignment includes Python programming, API integration, SQLite database operations, CSV data processing, data visualization, database workflows, LLM concepts, vector databases, and project documentation.
 
 ## Progress
 
@@ -11,8 +13,8 @@ This repository contains my solutions for the AccuKnox AI Security Engineer Trai
 | Assignment 1, Q3: CSV to SQLite | Done |
 | Assignment 1, Q4: Most Complex Python Code | Done |
 | Assignment 1, Q5: Most Complex Database Code | Done |
-| Assignment 2: Written Answers | In Progress |
-| Assignment 3: Project Write-up | Pending |
+| Assignment 2: Written Answers | Done |
+| Assignment 3: Project Write-up | Done |
 
 ---
 
@@ -25,7 +27,7 @@ This repository contains my solutions for the AccuKnox AI Security Engineer Trai
 pip install requests matplotlib
 ```
 
-**Note:** Q3 uses only Python standard library modules. No additional packages are required for Q3.
+**Note:** Q3 uses only Python standard library modules. No additional packages are required.
 
 ---
 
@@ -216,7 +218,7 @@ This implementation demonstrates my understanding of Python file handling, CSV p
 
 ### Source Code
 
-[View Q5 – Order Controller](https://github.com/MrSumitBhoi1307/ShivSamarth/blob/main/backend/controllers/orderController.js)
+[View Q5 – Order Controller](https://github.com/MrSumitbhoi1307/ShivSamarth/blob/main/backend/controllers/orderController.js)
 
 ### Description
 
@@ -236,17 +238,33 @@ This implementation demonstrates my understanding of MongoDB, Mongoose schemas, 
 
 # Assignment 2: Written Answers
 
-**Status:** In Progress
+**Status:** Done
 
-The written answers for Assignment 2 are currently being prepared.
+The written answers cover:
+
+- Self-rating in AI, LLM, ML, and Deep Learning.
+- Key architectural components of an LLM-based chatbot.
+- Vector databases and my choice for a hypothetical problem.
+
+**Answers:** [View Assignment 2 – Written Answers](assignment-2/answers.md)
 
 ---
 
 # Assignment 3: Project Write-up
 
-**Status:** Pending
+**Status:** Done
 
-The project write-up for Assignment 3 will be added after completing Assignment 2.
+### Project: DevFlow AI
+
+DevFlow AI is a full-stack AI-powered developer workflow platform for project and issue tracking.
+
+It includes JWT authentication, role-based access, and Gemini AI integration for code reviews and bug analysis.
+
+**Write-up:** [View Assignment 3 – Project Write-up](assignment-3/project.md)
+
+**GitHub:** https://github.com/MrSumitBhoi1307/DevFlow-AI
+
+**Live Demo:** https://dev-flow-ai-pi.vercel.app/
 
 ---
 
@@ -269,5 +287,7 @@ This assignment helped me gain practical experience with Python programming and 
 ## Conclusion
 
 Through this assignment, I gained practical experience in working with external APIs, processing structured data, managing SQLite databases, importing CSV files, and implementing database operations using MongoDB and Mongoose.
+
+I also explored LLM architecture, RAG concepts, and vector databases.
 
 I look forward to applying these concepts to more advanced programming and security-related tasks.
